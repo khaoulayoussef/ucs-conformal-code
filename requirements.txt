@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn==1.8.0
+scikit-ExSTraCS
+scikit-XCS
+tabpfn
+wittgenstein
+matplotlib

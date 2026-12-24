@@ -1,0 +1,38 @@
+id,claim,p,p_holm,p_bh,Holm<0.05,BH<0.05
+1,"SAPS longer than APS, GB, no deferral (30 rep.)",0.0002,0.0074,0.00148,True,True
+2,model-free hard cases: LR,0.00024,0.00864,0.00148,True,True
+3,model-free hard cases: RF,0.00024,0.00864,0.00148,True,True
+4,model-free hard cases: SVM,0.00024,0.00864,0.00148,True,True
+5,model-free hard cases: MLP,0.00024,0.00864,0.00148,True,True
+6,model-free hard cases: GB,0.00024,0.00864,0.00148,True,True
+7,APS > standard on hard cases: MLP,0.0005,0.0155,0.00168,True,True
+8,APS > standard on hard cases: SVM,0.0005,0.0155,0.00168,True,True
+9,pooling vs one UCS,0.0005,0.0155,0.00168,True,True
+10,APS > standard on hard cases: RF,0.0005,0.0155,0.00168,True,True
+11,APS > standard on hard cases: LR,0.0005,0.0155,0.00168,True,True
+12,model-free hard cases: XCS,0.001,0.026,0.00247,True,True
+13,RAPS shorter than APS (UCS),0.001,0.026,0.00247,True,True
+14,UCS hard-case coverage above baselines (standard score),0.001,0.026,0.00247,True,True
+15,pooling vs 2500 rules,0.001,0.026,0.00247,True,True
+16,"SAPS longer than APS, GB, deferral 40% (30 rep.)",0.0017,0.0374,0.00393,True,True
+17,conflict-case coverage APS > standard: XCS,0.002,0.042,0.00411,True,True
+18,APS > standard on hard cases: XCS,0.002,0.042,0.00411,True,True
+19,APS > standard on hard cases: UCS,0.0024,0.0456,0.00444,True,True
+20,"ES-APS shorter than APS, not matched (UCS)",0.0024,0.0456,0.00444,True,True
+21,conflict-case coverage APS > standard: UCS,0.003,0.051,0.00529,False,True
+22,ES-APS shorter at equal coverage (UCS),0.005,0.08,0.00841,False,True
+23,Mondrian groups: UCS size-stratified,0.008,0.12,0.01233,False,True
+24,new datasets LR/SVM/MLP/RF/GB,0.008,0.12,0.01233,False,True
+25,tuned UCS,0.01,0.13,0.0137,False,True
+26,Mondrian groups: XCS size-stratified,0.01,0.13,0.0137,False,True
+27,model-free hard cases: UCS,0.01,0.13,0.0137,False,True
+28,APS > standard on hard cases: kNN,0.0122,0.13,0.01612,False,True
+29,Mondrian groups: UCS worst-slice,0.013,0.13,0.01659,False,True
+30,XCS hard-case coverage above baselines,0.0137,0.13,0.0169,False,True
+31,new datasets UCS,0.016,0.13,0.0191,False,True
+32,new datasets XCS,0.023,0.138,0.02659,False,True
+33,"SAPS shorter than APS, UCS, deferral 40% (30 rep.)",0.0266,0.138,0.02982,False,True
+34,ES-APS on the six later datasets,0.031,0.138,0.03277,False,True
+35,XCS without failed cells,0.031,0.138,0.03277,False,True
+36,"SAPS shorter than APS, UCS, no deferral (30 rep.)",0.0327,0.138,0.03361,False,True
+37,pooling vs 5x iterations,0.042,0.138,0.042,False,True

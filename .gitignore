@@ -1,0 +1,7 @@
+tv/
+__pycache__/
+*.pyc
+.env
+*token*
+*secret*
+data_cache/

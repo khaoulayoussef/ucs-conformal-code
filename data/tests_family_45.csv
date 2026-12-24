@@ -1,0 +1,46 @@
+id,claim,metric,diff,wins,n,p,p_holm,p_bh,Holm<0.05,BH<0.05
+1,TabPFN vs RF,accuracy_kept,0.025911,0,23,0.0,1.1e-05,3e-06,True,True
+2,TabPFN vs UCS ES-APS,size,-0.65076,23,23,0.0,1.1e-05,3e-06,True,True
+3,TabPFN vs RF,size,-0.237863,23,23,0.0,1.1e-05,3e-06,True,True
+4,isotonic iso_B vs raw_B (UCS),cov_hard_knn,-0.063782,23,23,0.0,1.1e-05,3e-06,True,True
+5,ES-APS vs APS (UCS),cov_hard_knn,-0.055505,22,23,1e-06,2.9e-05,6e-06,True,True
+6,TabPFN deferral vs none,size,-0.1851,20,23,5e-06,0.000181,3.4e-05,True,True
+7,rank score on smoothed shares vs ES-APS (UCS),size,0.140201,2,23,8e-06,0.000307,5.1e-05,True,True
+8,exact deferral vs current (UCS),cov_hard_knn,-0.061023,20,23,1.3e-05,0.000498,7.4e-05,True,True
+9,ES-APS vs APS (UCS),size,-0.535282,19,23,1.7e-05,0.000618,8.3e-05,True,True
+10,"deferral vs random deferral, ES-APS (UCS)",size,-0.214811,19,23,8.8e-05,0.003184,0.000398,True,True
+11,ES-APS vs APS (UCS),share_single,0.083492,4,23,0.000128,0.004473,0.000523,True,True
+12,"compaction PDRC vs QRF (ES-APS, 5 repeats)",accuracy,-0.02735,21,23,0.000215,0.007304,0.000806,True,True
+13,isotonic iso_B vs raw_B (UCS),size,-0.280583,18,23,0.000298,0.009835,0.001032,True,True
+14,DS-APS vs APS,cov_hard_knn,-0.04893,20,23,0.000408,0.013054,0.001224,True,True
+15,exact deferral vs current (UCS),size,-0.13079,18,23,0.000408,0.013054,0.001224,True,True
+16,"deferral vs random deferral, ES-APS (UCS)",cov_hard_knn,-0.073604,19,23,0.000475,0.014255,0.001336,True,True
+17,"compaction CRA2 vs QRF (ES-APS, 5 repeats)",accuracy,-0.037882,19,23,0.00102,0.029574,0.002699,True,True
+18,"nu=10 vs nu=1 (ES-APS, deferral)",size,0.076153,5,23,0.001279,0.035802,0.003197,True,True
+19,"nu=5 vs nu=1 (ES-APS, deferral)",accuracy_kept,0.00819,5,23,0.001458,0.039377,0.003281,True,True
+20,"nu=5 vs nu=1 (ES-APS, no deferral)",share_single,0.030443,4,23,0.001458,0.039377,0.003281,True,True
+21,alpha-allocation inter_cola vs s1_halfcal (UCS),size,-0.145714,17,23,0.00166,0.041497,0.003557,True,True
+22,"deferral vs random deferral, ES-APS (UCS)",share_single,0.073475,5,23,0.002416,0.057976,0.004941,False,True
+23,TabPFN deferral vs none,cov_hard_knn,-0.073337,16,23,0.004851,0.111581,0.009492,False,True
+24,alpha-allocation inter_cola vs s1_halfcal (UCS),cov_hard_knn,-0.021232,17,23,0.008262,0.181767,0.015492,False,True
+25,"nu=5 vs nu=1 (ES-APS, no deferral)",acc_single,0.024709,5,23,0.009146,0.19207,0.016463,False,True
+26,DS ignorance vs random deferral (ES-APS),cov_hard_knn,-0.057044,16,23,0.012295,0.245891,0.021279,False,True
+27,rank score on smoothed shares vs ES-APS (UCS),cov_hard_knn,0.009856,5,23,0.014315,0.27199,0.023859,False,True
+28,"nu=5 vs nu=1 (ES-APS, no deferral)",accuracy_kept,0.00595,5,23,0.014865,0.27199,0.02389,False,True
+29,"nu=10 vs nu=1 (ES-APS, deferral)",cov_hard_knn,0.031159,5,23,0.025423,0.432184,0.039449,False,True
+30,"nu=5 vs nu=1 (ES-APS, no deferral)",size,-0.023726,14,23,0.03838,0.614082,0.05757,False,False
+31,DS-APS vs ES-APS,size,0.168145,8,23,0.05223,0.783448,0.075818,False,False
+32,rank score on smoothed shares vs ES-APS (UCS),share_single,-0.026058,16,23,0.060518,0.847256,0.085104,False,False
+33,geometry weighting g0 vs base (defer),cov_hard_knn,0.013013,9,23,0.094528,1.0,0.128902,False,False
+34,geometry weighting g0 vs base (none),cov_hard_knn,0.003574,8,23,0.131107,1.0,0.173524,False,False
+35,DS ignorance vs share deferral (ES-APS),size,-0.099233,12,23,0.179334,1.0,0.230572,False,False
+36,DS ignorance vs share deferral (ES-APS),cov_hard_knn,0.01656,10,23,0.200155,1.0,0.250194,False,False
+37,TabPFN vs RF,cov_hard_knn,-0.002043,13,23,0.35701,1.0,0.434201,False,False
+38,TabPFN vs UCS ES-APS,cov_hard_knn,0.009302,10,23,0.376522,1.0,0.445881,False,False
+39,"nu=5 vs nu=1 (ES-APS, deferral)",cov_hard_knn,0.008456,10,23,0.622068,1.0,0.71777,False,False
+40,"compaction CRA2 vs QRF (ES-APS, 5 repeats)",size,0.012943,10,23,0.686879,1.0,0.772739,False,False
+41,"compaction PDRC vs QRF (ES-APS, 5 repeats)",cov_hard_knn,-0.0031,13,23,0.708884,1.0,0.778044,False,False
+42,"nu=5 vs nu=1 (ES-APS, no deferral)",cov_hard_knn,0.002897,12,23,0.753985,1.0,0.807841,False,False
+43,DS-APS vs ES-APS,cov_hard_knn,0.006574,11,23,0.903163,1.0,0.943365,False,False
+44,"compaction CRA2 vs QRF (ES-APS, 5 repeats)",cov_hard_knn,-0.001462,12,23,0.922401,1.0,0.943365,False,False
+45,"compaction PDRC vs QRF (ES-APS, 5 repeats)",size,-0.020421,9,23,1.0,1.0,1.0,False,False
