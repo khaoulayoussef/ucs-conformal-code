@@ -52,7 +52,7 @@ TabPFN v2 weights are open. Never put an access token in the code, in a data fil
 | Other conformal scores | `score_test.py` (add `--calib` for calibrated shares), `score_mechanism_sim.py` (simulation) | `score_results.csv`, `score_calib_results.csv`, `score_mechanism_synthetic.csv`, `score_paired_tests.csv`, `score_calib_paired_tests.csv` | see script headers |
 | Rule-based score in the spirit of CONFIDERAI, on RIPPER rules (an approximation) | `confiderai_test.py` | `confiderai_results.csv`, `confiderai_paired_tests.csv` | binary datasets |
 | Rare classes: thresholds by group | `rare_class_multi_test.py` (uses `rare_class_test.py`) | `rare_class_multi_results.csv`, `rare_class_results.csv`, `rare_class_multi_paired_tests.csv` | datasets with at least 4 rare classes; `rare_class_test.py`: the six rule-based sets |
-| Fuzzy variants of UCS (default and tuned) | `fuzzy_lcs_test.py`, `fuzzy_tune_test.py`; votes exported by `export_votes_fuzzy.jl` and `export_votes_fuzzy_tune.jl` | `fuzzy_results.csv`, `fuzzy_paired_tests.csv` (default settings), `tune_raw.csv` (both systems tuned) | needs Julia and the public jUCS and Beta4-UCS code, see script headers |
+| Fuzzy variants of UCS (default and tuned) | `fuzzy_lcs_test.py`, `fuzzy_tune_test.py`; votes exported by `export_votes_fuzzy.jl` and `export_votes_fuzzy_tune.jl` | `fuzzy_results.csv`, `fuzzy_paired_tests.csv` (default settings), `fuzzy_results_N2000.csv` (at most 2000 rules, six datasets), `tune_raw.csv` (both systems tuned) | needs Julia and the public jUCS and Beta4-UCS code, see script headers |
 | Class-wise against marginal thresholds | `marginal_test.py` | `marginal_results.csv` | the six rule-based sets |
 | Car evaluation diagnosis (3 runs) | `car_diag.py` | not included | car |
 
