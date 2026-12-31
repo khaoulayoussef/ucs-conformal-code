@@ -1,0 +1,17 @@
+a,b,metric,mean_diff,n_a_higher,n_ds,p_raw
+rule_score_tb,aps_ripper,coverage,0.046227691392639346,6,6,0.03125
+rule_score_tb,aps_ripper,size,-0.03464031810808521,3,6,0.84375
+rule_score_tb,aps_ripper,cov_hard_model,-0.018092311061061035,3,6,0.84375
+rule_score_tb,aps_ripper,cov_hard_knn,0.004272866616616651,4,6,0.6875
+rule_score_tb,lac_ripper,coverage,0.005661171276700923,6,6,0.03125
+rule_score_tb,lac_ripper,size,0.02004031179259891,5,6,0.0625
+rule_score_tb,lac_ripper,cov_hard_model,0.03375766391391392,6,6,0.03125
+rule_score_tb,lac_ripper,cov_hard_knn,0.01238863863863865,5,6,0.0625
+rule_score,aps_ripper,coverage,0.0813620431483771,6,6,0.03125
+rule_score,aps_ripper,size,0.3880720809441669,6,6,0.03125
+rule_score,aps_ripper,cov_hard_model,0.056733295795795835,5,6,0.21875
+rule_score,aps_ripper,cov_hard_knn,0.11891798048048052,6,6,0.03125
+lac_ripper,aps_ripper,coverage,0.04056652011593842,6,6,0.03125
+lac_ripper,aps_ripper,size,-0.05468062990068412,1,6,0.21875
+lac_ripper,aps_ripper,cov_hard_model,-0.051849974974974955,2,6,0.15625
+lac_ripper,aps_ripper,cov_hard_knn,-0.008115772022021997,2,6,0.6875
